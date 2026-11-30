@@ -1,0 +1,1 @@
+import{Ot as e}from"./index-Dw30-K1d.js";function t(t){let n=e.currentAcademyId(t);return t.role===`coach`?t.staff.find(e=>e.id===`s-3`)?.teams??[`t-u15`,`t-u17`]:t.teams.filter(e=>e.academyId===n).map(e=>e.id)}export{t};

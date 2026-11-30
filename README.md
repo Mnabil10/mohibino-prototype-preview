@@ -3,7 +3,7 @@
 This repository only hosts a **built review preview** of the draft pull request
 https://github.com/Mnabil10/mohibino-prototype/pull/2 (branch `redesign/cinematic-experience`).
 
-- Preview: https://mnabil10.github.io/mohibino-prototype-preview/
+- Preview: https://mnabil10.github.io/mohibino-prototype-preview/ (built from PR #2 @ e3772a8)
 - Production prototype (unchanged, v1): https://mnabil10.github.io/mohibino-prototype/
 
 All data is fictional and stays in the browser (localStorage). The preview is not indexed by search engines.
